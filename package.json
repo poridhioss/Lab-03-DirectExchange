@@ -1,0 +1,17 @@
+{
+  "name": "lab4-direct-exchange",
+  "version": "1.0.0",
+  "description": "Log Management System with Direct Exchange",
+  "main": "log-producer.js",
+  "scripts": {
+    "setup": "node exchange-setup.js",
+    "producer": "node log-producer.js",
+    "info": "node info-consumer.js",
+    "warning": "node warning-consumer.js",
+    "error": "node error-consumer.js",
+    "critical": "node critical-consumer.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.3"
+  }
+}
